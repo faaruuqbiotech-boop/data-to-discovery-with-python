@@ -52,3 +52,16 @@ Work through 23 video lessons across eight modules.
 ### Module 8 — Survival Analysis
 
 1. [Survival Analysis](https://www.youtube.com/watch?v=Wo9RNcHM_bs)
+
+## PDF Reading Materials
+
+### Statistics
+
+- [Variables](Variables.pdf)
+- [Statistical Tests Used](Statistical%20tests%20used.pdf)
+
+### Academic Writing and Publishing
+
+- [Academic Writing](Academic%20Writing.pdf)
+- [Writing a Scientific Article — A Step-by-Step Guide for Beginners](Writing%20a%20scientific%20article_%20A%20step-by-step%20guide%20for%20beginners.pdf)
+- [Publishing in an Indexed Journal](How%20to%20accept%20paper%20in%20indexed%20journal.pdf)
