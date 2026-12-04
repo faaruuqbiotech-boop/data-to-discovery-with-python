@@ -1,10 +1,14 @@
-# Preparatory materials (Python for Data analysis)
+# Statistics for Python Data Analysis
 
-Use these preparatory materials to build a foundation in statistics for Python data analysis. Topics include data types, descriptive statistics, confidence intervals, hypothesis testing, regression, and survival analysis.
+![Illustration of a scatter plot and a bell curve](statistics-banner.png)
+
+Build the statistical foundation you’ll use to explore data and interpret results in Python.
+
+[Watch the video lessons](#introduction-to-statistics) · [Browse the reading materials](#pdf-reading-materials)
 
 ## Introduction to Statistics
 
-Work through 23 video lessons across eight modules.
+Follow 23 video lessons across eight modules, from data types and descriptive statistics to regression and survival analysis.
 
 ### Module 1 — Foundations and Data Types
 
@@ -54,6 +58,10 @@ Work through 23 video lessons across eight modules.
 1. [Survival Analysis](https://www.youtube.com/watch?v=Wo9RNcHM_bs)
 
 ## PDF Reading Materials
+
+![Illustration of a research notebook and reading materials](reading-materials-banner.png)
+
+Use these five PDFs to review variables and statistical tests, and to develop your academic writing and publishing skills.
 
 ### Statistics
 
