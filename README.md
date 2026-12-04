@@ -73,3 +73,8 @@ Use these five PDFs to review variables and statistical tests, and to develop yo
 - [Academic Writing](Academic%20Writing.pdf)
 - [Writing a Scientific Article — A Step-by-Step Guide for Beginners](Writing%20a%20scientific%20article_%20A%20step-by-step%20guide%20for%20beginners.pdf)
 - [Publishing in an Indexed Journal](How%20to%20accept%20paper%20in%20indexed%20journal.pdf)
+
+
+## Practical Statistics Guide
+
+[Statistical Methods and Data Analysis: A Practical Guide for Beginners](statistical-methods-and-data-analysis.md), prepared by Omar Aweis Ali.
