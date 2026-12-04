@@ -1,10 +1,10 @@
 # Preparatory materials (Python for Data analysis)
 
-Preparatory resources for GIS, remote sensing, Google Earth Engine, and climate data analysis, including tutorials, geospatial datasets, training manuals, and Python learning materials.
+Use these preparatory materials to build a foundation in statistics for Python data analysis. Topics include data types, descriptive statistics, confidence intervals, hypothesis testing, regression, and survival analysis.
 
 ## Introduction to Statistics
 
-The [SI Analytics course](https://www.sianalytics.org/portal/self-paced/introduction-to-statistics) includes 23 video lessons across eight modules.
+Work through 23 video lessons across eight modules.
 
 ### Module 1 — Foundations and Data Types
 
