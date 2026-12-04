@@ -1,4 +1,4 @@
-# Statistics for Python Data Analysis
+# Data to Discovery with Python
 
 ![Illustration of a scatter plot and a bell curve](statistics-banner.png)
 
